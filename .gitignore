@@ -1,0 +1,28 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go test / coverage
+*.test
+*.out
+coverage.html
+
+# Secrets (any project)
+.env
+*.token
+google_credentials.json
+google_token.json
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# local-assistant specific
+/local-assistant/assistant
+/local-assistant/CLAUDE.md
+/local-assistant/docs/
